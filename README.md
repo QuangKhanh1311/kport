@@ -18,6 +18,10 @@ KPORT is a native macOS menu bar app for the ports and services in your developm
 - Xcode Command Line Tools (`xcode-select --install`).
 - Docker CLI and a running Docker daemon for Docker features; other features work without Docker.
 
+## Can't see the menu bar icon?
+
+On MacBooks with a notch, a crowded menu bar hides new icons behind the camera housing. Open KPORT again (Spotlight, Finder or `open -a KPORT`) and the same panel appears as a regular window. ⌘-drag menu bar icons to reorder them, or hide some in System Settings → Menu Bar.
+
 ## Build and install
 
 ```sh
