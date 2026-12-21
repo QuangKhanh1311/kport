@@ -1,4 +1,5 @@
 // swift-tools-version:5.10
+// Tests are a plain harness compiled together with the core sources: run them with `make test`.
 import PackageDescription
 
 let package = Package(
@@ -11,6 +12,5 @@ let package = Package(
     targets: [
         .target(name: "KPortCore"),
         .executableTarget(name: "KPORT", dependencies: ["KPortCore"]),
-        .testTarget(name: "KPortCoreTests", dependencies: ["KPortCore"]),
     ]
 )
